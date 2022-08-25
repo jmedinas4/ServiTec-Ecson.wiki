@@ -1,5 +1,5 @@
 ##### Planeacion
-* [Contrato](verContrato)
+* [Contrato](ContratoAplicacion)
 ----
 ##### Analisis
 ----
