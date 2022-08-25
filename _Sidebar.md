@@ -1,10 +1,10 @@
-##### * Planeacion
+#### Planeacion
  [Contrato](ContratoAplicacion)
 ----
-##### * Analisis
+#### Analisis
 ----
-##### * Diseño
+#### Diseño
 ----
-##### * Construccion
+#### Construccion
 ----
-##### * Implementacion
+#### Implementacion
