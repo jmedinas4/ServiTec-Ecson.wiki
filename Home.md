@@ -1,4 +1,2 @@
-# Bienvenido a Servicio Tecnico
+# Bienvenido a Servicio Técnico
 
-|asdsafsa|
-|asffsaasf|
