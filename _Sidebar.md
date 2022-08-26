@@ -1,11 +1,11 @@
 #### Planeacion
 ##### * [Contrato](ContratoAplicacion)
-##### *[ActaDeInicio](actadeinicio)
+##### * [ActaDeInicio](actadeinicio)
 ----
 #### Analisis
 ----
 #### Diseño
-##### *[DiagramaDeClases](DiagramaDeClases)
+##### * [DiagramaDeClases](DiagramaDeClases)
 #### Construccion
 ----
 #### Implementacion
