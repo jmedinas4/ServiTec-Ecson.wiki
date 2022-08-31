@@ -6,4 +6,4 @@ Para esto se reunieron las partes, es decir el señor BOYACA VASQUEZ ANDERSON FE
 
 * Acta de inicio firmada.
 
-[ACTADEINICIOFirmada](https://github.com/jmedinas4/ServiTec-Ecson/files/9457418/ACTA.DE.INICIO.Firmada.pdf)
+[ActaDeInicioFirmada](https://github.com/jmedinas4/ServiTec-Ecson/files/9457418/ACTA.DE.INICIO.Firmada.pdf)
