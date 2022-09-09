@@ -1,5 +1,6 @@
 # Listado de requerimientos
 
 
-|Req01|-----|---------|
+
+|Req01|
 saf safsafsasafsaf
