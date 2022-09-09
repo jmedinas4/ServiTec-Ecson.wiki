@@ -3,4 +3,4 @@
 
 |Codigo|Descripcion-¿Que?|  ¿Quien?  |¿Como?
 |-----|-----|  -------  |-----|
-|safsa|sfaf
+|Req01|Reportar Falla| Usuario | Por medio de una interfaz con 3 campos podra reportar la falla|
