@@ -1,5 +1,5 @@
 # Listado de requerimientos
 
 
-|Req01|¿Que?|
-|-----|-----|
+|Req01|¿Que?|¿Quien?|¿Como?
+|-----|-----|-------|-----|
