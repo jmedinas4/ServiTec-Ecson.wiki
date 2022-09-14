@@ -6,6 +6,8 @@
 
 
 ## Listado de requerimientos
+***
+
 |Codigo|Descripcion-¿Que?|  ¿Quien?  |¿Como?|Check|
 |-----|-----|  -------  |-----|-----|
 |Req01|El usuario tendrá la posibilidad de Reportar Falla técnica| Usuario | Por medio de una interfaz con diferentes campos de entrada, el usuario indicará cuál es la falla, en donde se encuentra(dirección), y su número de identificación ||
