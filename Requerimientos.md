@@ -1,7 +1,6 @@
 # **REQUERIMIENTOS**
 
 ## A continuación se enunciarán los dos posibles usuarios que existirán en la aplicación a desarrollar.
-***
 
 ||USUARIOS|
 |--------------------------------|--|
@@ -9,6 +8,9 @@
 |Administrador|Es aquel que dará la orden al técnico para que se dirija a realizar la correspondiente visita.|
 
 _Cabe destacar, que la funcionalidad del administrador será manual, debido a que el tiempo estimado de cada visita será aproximadamente de dos horas, por consiguiente, el administrador se encargara de ordenar al técnico su salida, pero la asignación de la visita será automáticamente por la aplicación._
+
+
+***
 
 ## Listado de requerimientos
 
