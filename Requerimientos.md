@@ -4,7 +4,7 @@
 ***
 
 |USUARIOS|
-|-----|-----|
+|--|--|
 |ASAD|adsadsd|
 
 
