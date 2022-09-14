@@ -3,8 +3,8 @@
 ## A continuación se enunciarán los dos posibles usuarios que existirán en la aplicación a desarrollar.
 ***
 
-|USUARIOS|
-|--------------------------------||
+|USUARIOS|--|
+|--------------------------------|--|
 |Usuario|Es aquel que tiene un inconveniente técnico y desea reportar una falla por medio de la aplicación.|
 
 
