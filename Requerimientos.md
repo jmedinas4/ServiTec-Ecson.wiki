@@ -1,4 +1,6 @@
 # **REQUERIMIENTOS**
+## A Continuación se enunciarán los dos posibles usuarios que existirán en la aplicación a desarrollar.
+
 
 
 
