@@ -1,10 +1,15 @@
-# Listado de requerimientos
+**# REQUERIMIENTOS**
+
+***
 
 
+##
+
+## Listado de requerimientos
 |Codigo|Descripcion-¿Que?|  ¿Quien?  |¿Como?|Check|
 |-----|-----|  -------  |-----|-----|
 |Req01|El usuario tendrá la posibilidad de Reportar Falla técnica| Usuario | Por medio de una interfaz con diferentes campos de entrada, el usuario indicará cuál es la falla, en donde se encuentra(dirección), y su número de identificación ||
-|Req01|Reportar Falla| Usuario | Por medio de una interfaz con 3 campos podra reportar la falla||
+|Req02|Existirán 3 técnicos| Aplicación| Por medio de una interfaz con 3 campos podra reportar la falla||
 |Req01|Reportar Falla| Usuario | Por medio de una interfaz con 3 campos podra reportar la falla||
 |Req01|Reportar Falla| Usuario | Por medio de una interfaz con 3 campos podra reportar la falla||
 |Req01|Reportar Falla| Usuario | Por medio de una interfaz con 3 campos podra reportar la falla||
