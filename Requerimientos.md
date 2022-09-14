@@ -6,7 +6,7 @@
 
 
 ## Listado de requerimientos
-***
+
 
 |Codigo|Descripcion-¿Que?|  ¿Quien?  |¿Como?|Check|
 |-----|-----|  -------  |-----|-----|
