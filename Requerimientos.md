@@ -16,8 +16,9 @@ _Cabe destacar, que la funcionalidad del técnico será manual, debido a que el 
 
 |Codigo|Descripcion-¿Que?|  ¿Quien?  |¿Como?|Check|
 |-----|-----|  -------  |-----|-----|
-|Req01|El usuario tendrá la posibilidad de Reportar Falla técnica| Usuario | Por medio de una interfaz con diferentes campos de entrada, el usuario indicará cuál es la falla, en donde se encuentra(dirección), y su número de identificación ||
-|Req02|Existirán 3 técnicos| Aplicación| Por medio de una interfaz con 3 campos podra reportar la falla||
+|Req01|El usuario tendrá la posibilidad de Reportar Falla técnica| Usuario |Como usuario Por medio de una interfaz con diferentes campos de entrada, podre indicar cuál es la falla técnica que se presentó, en donde me encuentro(dirección), y mi número de identificación ||
+|Req02|Realizar visita| Técnico| Como técnico tendré que ver las asignaciones que la aplicación me haya asignado en mis horarios disponibles, tendré que revisar que citas se me han asignado con su correspondiente información del usuario, y tendré la opción de realizar un informe al terminar la visita, esta gestión la realizaré manualmente.||
+|Req03|Existirán 3 técnicos| Aplicación| La aplicación dispondrá inicialmente de tres técnicos, los cuales se les será asignada una tarea automáticamente. Cada técnico contará con 4 horarios disponibles, denominados bloques, cada bloque tendrá una duración de dos horas ||
 |Req01|Reportar Falla| Usuario | Por medio de una interfaz con 3 campos podra reportar la falla||
 |Req01|Reportar Falla| Usuario | Por medio de una interfaz con 3 campos podra reportar la falla||
 |Req01|Reportar Falla| Usuario | Por medio de una interfaz con 3 campos podra reportar la falla||
