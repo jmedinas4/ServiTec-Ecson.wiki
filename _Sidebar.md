@@ -1,13 +1,13 @@
-#### Planeacion
+# Planeacion
 * [Contrato](ContratoAplicacion)
 * [ActaDeInicio](actadeinicio)
 * [Cronograma](cronograma)
 ----
-#### Analisis
+# Analisis
 ----
 * [Requerimientos](Requerimientos)
-#### Diseño
+# Diseño
 
-#### Construccion
+# Construccion
 ----
-#### Implementacion
+# Implementacion
