@@ -4,7 +4,7 @@
 ***
 
 |USUARIOS|
-|--------------------------------|
+|--------------------------------||
 |Usuario|Es aquel que tiene un inconveniente técnico y desea reportar una falla por medio de la aplicación.|
 
 
