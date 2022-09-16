@@ -18,7 +18,7 @@ Se creara una aplicación web para el servicio técnico de mantenimiento de impr
 
 
 |Codigo|Descripcion-¿Que?|  ¿Quien?  |Check|
-|-----|-----|  -------  |-----|-----|
+|-----|-----|  -------  |-----|
 |Req0|El usuario dispondrá de una interfaz grafica que le permita ingresar sus datos.  Como usuario Por medio de una interfaz con diferentes campos de entrada, como lo son la falla técnica que se presentó, en donde me encuentro(dirección), y una vez llena esta información podre reportar la falla.| Usuario | Y |
 |Req01|El usuario tendrá la posibilidad de Reportar Falla técnica. Como usuario Por medio de una interfaz con diferentes campos de entrada, podre indicar cuál es mi falla, la aplicación me agendara una visita con los posibles técnicos en donde me seleccione el horario mas próximo a la fecha del reporte de la falla. | Usuario | Y |
 |Req02|El técnico cuanto tenga una cita agendada deberá Realizar una visita .Como técnico tendré que ver las asignaciones que la aplicación me haya asignado en mis horarios disponibles, tendré que revisar que citas se me han asignado con su correspondiente información del usuario, y tendré la opción de realizar un informe al terminar la visita, esta gestión la realizaré manualmente.| Técnico| Y |
