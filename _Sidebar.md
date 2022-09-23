@@ -6,7 +6,7 @@
 # Analisis
 ----
 * [Requerimientos](Requerimientos)
-* [ListadoCasosDeUso](Casos de uso)
+* [ListadoCasosDeUso](CasosDeUso)
 # Diseño
 
 # Construccion
