@@ -8,7 +8,7 @@
 | Datos entrada| Falla Tecnica, direccion, nombre. |
 | Datos salida| Mensaje "Ok, con horario correspondiente", mensaje "No hay citas disponibles" |
 | Actor | usuario |
-| Requerimiento  base  |
+| Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
 | Mockup| ![mockupmedicos](https://user-images.githubusercontent.com/54365595/158921344-39c5005c-25cd-43b2-9d46-83deea3a56ba.png)|
