@@ -19,7 +19,7 @@
 | 1. Registrar los datos entrada |  |
 | 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
 | | 4. Asignar cita|
-| | 5. Mostar mensaje fecha cita agendada|
+| | 5. Mostar mensaje con el mensaje "¡Se ha asignado cita exitosamente(con fecha de cita)!"|
 
 ## Excepciones
 
