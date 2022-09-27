@@ -1,6 +1,8 @@
 # Casos de uso
 ### Listado general de casos de uso. 
-![Diagrama](https://user-images.githubusercontent.com/87206869/192618036-00127668-bf5c-4f20-8fb3-981165f0abc3.jpg)
+| Diagrama|
+|-------------------------|
+|![Diagrama](https://user-images.githubusercontent.com/87206869/192618036-00127668-bf5c-4f20-8fb3-981165f0abc3.jpg)|
 | Código| Nombre corto | Prioridad | 
 |-------------------------|---------------------------------|-------------------------|
 | [CU01](ReportarFalla) | Reportar falla.   | <ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>|
