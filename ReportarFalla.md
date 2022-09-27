@@ -26,5 +26,5 @@
 | Paso | Solución|
 | -----| ---- |
 | 3. Los datos no son validos | 3.1. Nombre en campo de numero  |
-|  | 3.2. | Fecha de cita asingnada previamente
-|  | 3.3. Id cista repetido|
+|  | 3.2. | Fecha de cita asingnada previamente |
+|  | 3.3. |Id cista repetido|
