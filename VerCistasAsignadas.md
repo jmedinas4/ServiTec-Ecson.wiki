@@ -15,9 +15,11 @@
 ## Flujo
 
 | Actor | Sistema|
+| -----| ---- |
 | | 1. Mostrar citas que han sido asignadas |
 
 ## Excepciones
 
 | Paso | Solución|
+| -----| ---- |
 | 1.Cargar datos erroneos | 1.1. Validar la asignacion de fechas.|
