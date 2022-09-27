@@ -16,15 +16,13 @@
 
 | Actor | Sistema|
 | -----| ---- |
-| 1. Registrar los datos entrada |  |
-| 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
-| | 4. Asignar cita|
-| | 5. Mostar mensaje con el mensaje "¡Se ha asignado cita exitosamente(con fecha de cita)!"|
+| 1. Seleccionar horario con cita agendada |  |
+| 2. Hacer click sobre opcion "confirmar"| 3. Validar que la cita no haya sido reportada  |
+| | 4. Mostrar ventana de reporte|
+| | 5. Indicar a usuario el resultado de la cita por medio de ventana|
 
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-| 3. Los datos no son validos | 3.1. Nombre en campo de numero  |
-|  | 3.2.  Fecha de cita asingnada previamente |
-|  | 3.3. Id cista repetido|
+| 1. La cita no existe | 3.1. Validar existencia antes de reportarla |
