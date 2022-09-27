@@ -18,13 +18,13 @@
 | -----| ---- |
 | 1. Registrar los datos entrada |  |
 | 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
-| | 4. Validar que la fecha de nacimiento menor a hoy|
-| | 5. Validar la fecha de cita sea mayor a hoy|
-| | 6. Validar el tipo de fecha según la edad
+| | 4. Asignar cita|
+| | 5. Mostar mensaje fecha cita agendada|
+
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-| 3. Los datos no son vacíos | 3.1. No almaceno  |
-|  | 3.2. Mensaje en pantalla "Datos vacíos"|
-|  | 3.3. Volver a la pantalla de crear cita|
+| 3. Los datos no son validos | 3.1. Nombre en campo de numero  |
+|  | 3.2. | Fecha de cita asingnada previamente
+|  | 3.3. Id cista repetido|
