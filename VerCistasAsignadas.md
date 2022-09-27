@@ -11,7 +11,7 @@
 | Requerimiento  base  | RQ02 |
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
-| Mockup| ![mockupmedicos](https://user-images.githubusercontent.com/87206869/191875546-ba72a368-93a7-44d5-830c-cbed22d6ef78.png)|
+| Mockup| ![mockupvercitas](https://user-images.githubusercontent.com/87206869/192620802-258ea154-5d7a-47ce-af09-42a372814d2a.png)|
 ## Flujo
 
 | Actor | Sistema|
