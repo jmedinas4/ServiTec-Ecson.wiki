@@ -3,14 +3,14 @@
 | Campo| Información|
 | -----| ---- |
 | Autor |Jonathan - 22/09/2022 |
-| Nombre | Reportar Falla |
-| Descripción | El usuario ingresará sus datos (dirección, nombre) y la falla que tiene en una interfaz gráfica con sus correspondientes campos de datos.|
-| Datos entrada| Falla Tecnica, direccion, nombre. |
-| Datos salida| Mensaje "Ok, con horario correspondiente", mensaje "No hay citas disponibles" |
-| Actor | usuario |
-| Requerimiento  base  | RQ01|
+| Nombre | Ver Citas Asignadas |
+| Descripción |El técnico podra ver que citas le han sido asignadas. Se le permitira por medio de una interfaz poder ver que citas tiene con disponibilidad y sin disponibilidad. |
+| Datos entrada| N/A |
+| Datos salida| Citas |
+| Actor | Tecnico |
+| Requerimiento  base  | RQ02 |
 | Precondiciones  | N/A|
-| Postcondiciones | Asignar cita |
+| Postcondiciones | N/A |
 | Mockup| ![mockupmedicos](https://user-images.githubusercontent.com/87206869/191875546-ba72a368-93a7-44d5-830c-cbed22d6ef78.png)|
 ## Flujo
 
