@@ -2,12 +2,12 @@
 
 | Campo| Información|
 | -----| ---- |
-| Autor |Jonathan - 22/09/2022 |
+| Actor | Tecnico |
 | Nombre | Ver Citas Asignadas |
 | Descripción |El técnico podra ver que citas le han sido asignadas. Se le permitira por medio de una interfaz poder ver que citas tiene con disponibilidad y sin disponibilidad. |
 | Datos entrada| N/A |
 | Datos salida| Citas |
-| Actor | Tecnico |
+| Autor |Jonathan - 22/09/2022 |
 | Requerimiento  base  | RQ02 |
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
