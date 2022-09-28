@@ -2,12 +2,12 @@
 
 | Campo| Información|
 | -----| ---- |
-| Autor |Jonathan - 22/09/2022 |
+| Actor | Técnico |
 | Nombre | Digitar Informe |
 | Descripción | El técnico podrá ver realizar las visitas de las citas le han sido asignadas, tendrá la opción de realizar un informe al terminar la visita, se le mostrara una vista con los horarios laborales, en donde seleccionara a cuáles desea enviar el reporte de la visita realizada.|
 | Datos entrada| NombreVisitado, direccion, Fue solucionado el problema, comentarios adicionales |
 | Datos salida| |
-| Actor | Técnico |
+| Autor |Jonathan - 22/09/2022 |
 | Requerimiento  base  | RQ05|
 | Precondiciones  | N/A|
 | Postcondiciones | |
