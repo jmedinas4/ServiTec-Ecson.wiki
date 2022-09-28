@@ -2,15 +2,15 @@
 
 | Campo| Información|
 | -----| ---- |
-| Autor |Jonathan - 22/09/2022 |
+| Actor | Usuario |
 | Nombre | Realizar Visita |
 | Descripción | El técnico podrá ver realizar las visitas de las citas le han sido asignadas, se le permitira ver en dos colores las disponibilidades de sus horarios. Tambien se le habilitara un calendario en donde podra elegir el dia a buscar.|
 | Datos entrada| DiaSeleccionado |
 | Datos salida| Datos de horario.|
-| Actor | usuario |
+| Autor |Jonathan - 22/09/2022 |
 | Requerimiento  base  | RQ02.2|
-| Precondiciones  | N/A|
-| Postcondiciones | |
+| Precondiciones  | N/A |
+| Postcondiciones | N/A |
 | Mockup| ![mockup3](https://user-images.githubusercontent.com/87206869/192623922-17ea410e-52e7-4ede-acb5-f8953ef7f18d.png) |
 ## Flujo
 
