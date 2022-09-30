@@ -1,9 +1,9 @@
-# Realizar Visita
+# Aceptar Visita
 
 | Campo| Información|
 | -----| ---- |
 | Actor | Usuario |
-| Nombre | Realizar Visita |
+| Nombre | Aceptar Visita |
 | Descripción | El técnico podrá ver realizar las visitas de las citas le han sido asignadas, se le permitira ver en dos colores las disponibilidades de sus horarios. Tambien se le habilitara un calendario en donde podra elegir el dia a buscar.|
 | Datos entrada| DiaSeleccionado |
 | Datos salida| Datos de horario.|
