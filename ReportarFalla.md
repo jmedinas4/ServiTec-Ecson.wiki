@@ -6,7 +6,7 @@
 | Nombre | Reportar Falla |
 | Descripción | El usuario ingresará sus datos (dirección, nombre) y la falla que tiene en una interfaz gráfica con sus correspondientes campos de datos.|
 | Datos entrada| Falla Tecnica, direccion, nombre. |
-| Datos salida| Mensaje "Ok, con horario correspondiente", mensaje "No hay citas disponibles" |
+| Datos salida| Mensaje "Ok, con horario correspondiente, ID cita", mensaje "No hay citas disponibles" |
 | Autor |Jonathan - 22/09/2022 |
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
