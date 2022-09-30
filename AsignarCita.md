@@ -16,8 +16,9 @@
 
 | Actor | Sistema|
 | -----| ---- |
-| 1. Registrar los datos entrada |  |
-| 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
+| 1. Guardar los datos de entrada |  |
+| 2. Buscar disponibilidad de tecnicos|  |
+| 3. Seleccionar horario mas cercano|  |
 | | 4. Asignar cita|
 | | 5. Mostar mensaje con el mensaje "¡Se ha asignado cita exitosamente(con fecha de cita)!"|
 
@@ -25,6 +26,5 @@
 
 | Paso | Solución|
 | -----| ---- |
-| 3. Los datos no son validos | 3.1. Nombre en campo de numero  |
-|  | 3.2.  Fecha de cita asingnada previamente |
-|  | 3.3. Id cista repetido|
+| 1. Los tecnicos no existen| 1.1. Validar la lectura de los tecnicos|
+| 3.2.  Error formato de fecha  | 3.2.  Realizar correspondientes casteos y probarlos|
