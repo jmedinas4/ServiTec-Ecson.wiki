@@ -2,4 +2,5 @@
 
 | Diagrama|
 |-------------------------|
-|![Diagrama](https://user-images.githubusercontent.com/87206869/192618036-00127668-bf5c-4f20-8fb3-981165f0abc3.jpg)|
+|![diagramacasouso](https://user-images.githubusercontent.com/87206869/193164309-09e282a2-6475-4788-80f5-1eac4fd52492.png)|
+
