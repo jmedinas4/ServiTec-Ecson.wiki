@@ -3,7 +3,7 @@
 |-------------------------|---------------------------------|-------------------------|
 | [CU01](ReportarFalla) | Reportar falla.   | <ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>|
 | [CU02](AsignarCita) | Asignar Cita.   | <ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>|
-| [CU03](ConsultarEstadoDeCita) | ConsultarEstadoDeCita  | <ul><li>[ ] Alto</li><li>[x] Medio</li><li>[ ] Bajo</li></ul>|
+| [CU03](ConsultarEstadoFallaReportada) | Consultar Estado Falla Reportada| <ul><li>[ ] Alto</li><li>[x] Medio</li><li>[ ] Bajo</li></ul>|
 | [CU04](VerCistasAsignadas) | Ver Cistas Asignadas   | <ul><li>[ ] Alto</li><li>[x] Medio</li><li>[ ] Bajo</li></ul>|
 | [CU05](AceptarVisita) | Aceptar Visita   | <ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>|
 | [CU06](DigitarInformeDeVisita) |Digitar Informe de visita| <ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>|
