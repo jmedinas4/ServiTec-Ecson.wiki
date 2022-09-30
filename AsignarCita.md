@@ -1,16 +1,16 @@
-# Reportar Falla
+# Asignar Cita
 
 | Campo| Información|
 | -----| ---- |
-| Actor | Usuario |
-| Nombre | Reportar Falla |
-| Descripción | El usuario ingresará sus datos (dirección, nombre) y la falla que tiene en una interfaz gráfica con sus correspondientes campos de datos.|
-| Datos entrada| Falla Tecnica, direccion, nombre. |
+| Actor | Aplicación |
+| Nombre | Asignar Cita |
+| Descripción | Una vez el usuario reporte una falla, la aplicacion agendara una cita dependiendo el horario mas cercano al de la cita reportada, buscara los horarios de todos los tecnicos y elegira el mas proximo para el agendamiento de dicha cita.|
+| Datos entrada| Falla reportada. |
 | Datos salida| Mensaje "Ok, con horario correspondiente", mensaje "No hay citas disponibles" |
 | Autor |Jonathan - 22/09/2022 |
-| Requerimiento  base  | RQ01|
-| Precondiciones  | N/A|
-| Postcondiciones | Asignar cita |
+| Requerimiento  base  | RQ04|
+| Precondiciones  | Reportar Falla|
+| Postcondiciones | |
 | Mockup| ![mockupmedicos](https://user-images.githubusercontent.com/87206869/191875546-ba72a368-93a7-44d5-830c-cbed22d6ef78.png)|
 ## Flujo
 
