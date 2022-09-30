@@ -1,0 +1,1 @@
+ConsultarEstadoFallaReportada por crear(usuario)
