@@ -1,5 +1,6 @@
 # Diagrama conceptual
 | Diagrama|
 |-------------------------|
-|![diagramacasouso](https://user-images.githubusercontent.com/87206869/193165569-dd750400-2184-494b-ae2e-8f331993f1ec.png)|
+|![Diagrama en blanco - Página 1](https://user-images.githubusercontent.com/87206869/193956924-01f05f93-3b24-42f3-a16a-dc23b87ac709.png)
+|
 
