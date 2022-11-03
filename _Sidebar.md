@@ -9,7 +9,7 @@
 * [DiagramaCasosDeUso](DiagramaCasosDeUso)
 * [ListadoCasosDeUso](ListadoCasosDeUso)
 # Diseño
-* [DiagramaConceptual](DiagramaConceptual)
+* [Modelo de dominio](ModeloDominio)
 # Construccion
 ----
 # Implementacion
