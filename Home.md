@@ -8,5 +8,5 @@ Se debe realizar la creación de una aplicación web para la gestión del servic
 Se creara una aplicación web para el servicio técnico de mantenimiento de impresoras ECSON, con interfaz de usuario, la cual proporcionara ayuda para que el usuario pueda reportar una falla, además de ello, la aplicación asignara de manera automática al usuario una cita para que uno te los técnicos se disponga a realizar una visita correspondiente y que pueda traer consigo el informe que deberá presentarlo manualmente.
 
 
-# Elaborado por : Jonathan David Medina Sánchez
-# Universidad Central.
+### Elaborado por : Jonathan David Medina Sánchez
+### Universidad Central.
