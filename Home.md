@@ -10,3 +10,4 @@ Se creara una aplicación web para el servicio técnico de mantenimiento de impr
 
 ### Elaborado por : Jonathan David Medina Sánchez
 ### Universidad Central.
+### jonathan246852@gmail.com
