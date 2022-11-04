@@ -10,6 +10,7 @@
 * [ListadoCasosDeUso](ListadoCasosDeUso)
 # Diseño
 * [Modelo de dominio](ModeloDominio)
+* [Diagrama de Entidades](DiagramaEntidades)
 # Construccion
 ----
 # Implementacion
